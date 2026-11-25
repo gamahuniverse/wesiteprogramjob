@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Damon Darling | Support for the Community</title>
+<meta name="description" content="Financial support for people in need. A community initiative by Damon Darling.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#">Damon Darling <span>·</span> Support for the Community</a>
+  <a class="btn ghost" href="#apply">Apply for support</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Financial Support for People in Need</h1>
+    <p class="lead">A small act of kindness can make a meaningful difference. We give financial assistance to eligible people facing real financial challenges.</p>
+    <div class="actions"><a class="btn" href="#apply">Apply for support</a><a class="btn ghost" href="congratulations.html">Check my status</a></div>
+  </div>
+  <figure class="hero-photo">
+    <img src="assets/hero.jpg" alt="Damon Darling sitting on rocks by the sea" fetchpriority="high">
+    <figcaption>Damon Darling<small>Support for the Community</small></figcaption>
+  </figure>
+</div></section>
+
+<div class="marquee" aria-label="People who have received support"><div class="marquee-track" id="marquee-track"></div></div>
+
+<section class="block"><div class="wrap about">
+  <div>
+    <h2>Helping people take a positive step forward</h2>
+  </div>
+  <div>
+    <p>We believe that a small act of kindness can make a meaningful difference in someone’s life.</p>
+    <p>Through this initiative, we are providing financial assistance to eligible individuals who are facing genuine financial challenges. Our goal is simple: to offer support, create opportunities, and help people take a positive step toward a better future.</p>
+    <div class="values" style="margin-top:28px">
+      <div><h3>Generosity</h3><p>Help given freely to people who need it.</p></div>
+      <div><h3>Transparency</h3><p>Clear steps and honest communication, from application to decision.</p></div>
+      <div><h3>Dignity</h3><p>Everyone deserves a helping hand when they need one.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="block apply" id="apply"><div class="wrap"><div class="box">
+  <h2 style="font-size:clamp(1.9rem,3.6vw,2.8rem)">Apply for support</h2>
+  <p style="margin-top:10px">Tell us about your situation. Applications are reviewed by hand, and you will receive a reference code once approved.</p>
+  <!-- Replace YOUR_FORM_ID with a free Formspree form ID (formspree.io) -->
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Phone / WhatsApp<input name="phone" autocomplete="tel"></label>
+    <label>Country<input name="country" required></label>
+    <label>Why do you need support?<textarea name="reason" required></textarea></label>
+    <button class="btn" type="submit">Submit application</button>
+  </form>
+  <p class="fine">We never ask for payment, bank PINs or passwords to receive support. If anyone asks you for money in our name, do not pay and report it to us.</p>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <h3>Our promise</h3>
+  <p>We believe that a small act of kindness can make a meaningful difference in someone’s life.</p>
+  <p>Through this initiative, we are providing financial assistance to eligible individuals who are facing genuine financial challenges. Our goal is simple: to offer support, create opportunities, and help people take a positive step toward a better future.</p>
+  <p>This initiative is based on generosity, transparency, and the belief that everyone deserves a helping hand when they need one.</p>
+  <p class="copy">© <span id="yr"></span> Damon Darling · Support for the Community</p>
+</div></footer>
+<script>document.getElementById("yr").textContent=new Date().getFullYear()</script>
+<script src="js/main.js"></script>
+</body></html>

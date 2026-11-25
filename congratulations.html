@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check your status | Damon Darling Support for the Community</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html">Damon Darling <span>·</span> Support for the Community</a></div></header>
+<main class="cong"><div class="wrap"><div class="card">
+  <div id="lookup">
+    <h1>Check your status</h1>
+    <p>Enter the reference code we sent you after your application was approved.</p>
+    <form id="check-form" style="margin-top:20px;text-align:left">
+      <label>Reference code<input name="code" placeholder="e.g. DD-1001" required autocomplete="off"></label>
+      <button class="btn" type="submit">Check status</button>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+  </div>
+  <div id="result" class="hidden">
+    <div class="badge" aria-hidden="true">✓</div>
+    <h1>Congratulations, <span id="who"></span>!</h1>
+    <p>You are eligible for our community giveaway.</p>
+    <ol class="steps">
+      <li>Reply to our approval message to confirm your details.</li>
+      <li>We will tell you how and when your support is sent.</li>
+      <li>You never need to pay anything to receive it.</li>
+    </ol>
+    <a class="btn" href="index.html">Back to home</a>
+  </div>
+</div></div></main>
+<script src="js/main.js"></script>
+</body></html>
