@@ -1,7 +1,7 @@
 {
   "_note": "EDIT ME on GitHub. After you review an application, add the applicant's reference code and first name here. Codes are case-insensitive.",
   "approved": [
-    { "code": "DD-1001", "name": "Sample" }
+    { "code": "DD-1001", "name": "Donald" }
     { "code": "DD-1002", "name": "Sample" }
     { "code": "DD-1003", "name": "Sample" }
   ]
