@@ -62,3 +62,32 @@ footer .copy{margin-top:32px;padding-top:20px;border-top:1px solid #333c40;font-
  .hero .wrap,.about{grid-template-columns:1fr;gap:32px}
  .hero-photo{order:-1}.hero-photo figcaption{left:12px}
  section.block{padding:56px 0}}
+.brand {
+  display: inline-block;
+  width: 280px; /* Adjust width to fit your navbar/header */
+  overflow: hidden;
+  white-space: nowrap;
+  text-decoration: none;
+  color: inherit;
+  vertical-align: middle;
+}
+
+.marquee-track {
+  display: inline-block;
+  animation: scroll-text 12s linear infinite;
+}
+
+/* Pause scrolling when a user hovers over the link */
+.brand:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-text {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
